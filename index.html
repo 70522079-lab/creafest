@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feria de Emprendimientos Crea Fest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Logo Crea Fest">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="programa.html">Programa e inscripción</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="img/portada.jpeg" alt="Feria Crea Fest al aire libre">
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-flex">
+        <div class="hero-text-col">
+          <span class="badge">Feria de emprendimientos creativos</span>
+          <h1>CREA FEST</h1>
+          <p class="hero-subtitle">Lo hecho a mano, lo pensado a color.</p>
+          <p class="hero-description">
+            Un día para descubrir el talento local, conocer a quienes crean y poner manos a la obra.
+          </p>
+
+          <ul class="hero-details">
+            <li><i class="fa-regular fa-calendar"></i> Sábado 16 de enero de 2027</li>
+            <li><i class="fa-solid fa-location-dot"></i> Parque de la Exposición, Lima</li>
+            <li><i class="fa-regular fa-clock"></i> 10:00 a. m. a 6:00 p. m.</li>
+          </ul>
+
+          <a href="programa.html#inscripcion" class="btn">Ver programa e inscribirme</a>
+        </div>
+
+        <div class="hero-media-col">
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería de emprendimientos con CSS Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Hecho en Lima</span>
+          <h2>Conoce a los emprendimientos</h2>
+          <p>Tres maneras de crear, un mismo amor por lo hecho a mano.</p>
+        </div>
+
+        <div class="cards-grid">
+          <a href="programa.html#inscripcion" class="card" data-actividad="Taller de cerámica en frío">
+            <div class="card-img">
+              <img src="img/artesania.jpeg" alt="Taller Barro Vivo - Artesanía">
+            </div>
+            <div class="card-body">
+              <h3>Barro Vivo</h3>
+              <p>Artesanía en cerámica y piezas decorativas moldeadas a mano con esmaltes naturales.</p>
+              <span class="card-link">Inscribirme <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </a>
+
+          <a href="programa.html#inscripcion" class="card" data-actividad="Ilustración en vivo">
+            <div class="card-img">
+              <img src="img/ilustracion.jpeg" alt="Trazo Libre - Ilustración">
+            </div>
+            <div class="card-body">
+              <h3>Trazo Libre</h3>
+              <p>Ilustración independiente en prints, stickers, libretas y arte gráfico lleno de color.</p>
+              <span class="card-link">Inscribirme <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </a>
+
+          <a href="programa.html#inscripcion" class="card" data-actividad="Estampado y personalización de tote bags">
+            <div class="card-img">
+              <img src="img/personalizada.jpeg" alt="Hecho a Tu Medida - Personalizados">
+            </div>
+            <div class="card-body">
+              <h3>Hecho a Tu Medida</h3>
+              <p>Tote bags, tazas y accesorios personalizados creados al instante con tu propio diseño.</p>
+              <span class="card-link">Inscribirme <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2027 Crea Fest — Parque de la Exposición, Lima.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

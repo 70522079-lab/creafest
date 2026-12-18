@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programa e Inscripción — Crea Fest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Logo Crea Fest">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Inicio</a>
+        <a href="programa.html" class="active">Programa e inscripción</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Tabla de actividades -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Sábado 16 de enero de 2027</span>
+          <h2>Programa de actividades</h2>
+          <p>Consulta los horarios y los emprendimientos responsables de cada taller.</p>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Actividad</th>
+                <th>Hora</th>
+                <th>Emprendimiento responsable</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Taller de cerámica en frío</td>
+                <td>11:00 a. m.</td>
+                <td>Barro Vivo</td>
+              </tr>
+              <tr>
+                <td>Ilustración en vivo</td>
+                <td>02:00 p. m.</td>
+                <td>Trazo Libre</td>
+              </tr>
+              <tr>
+                <td>Estampado y personalización de tote bags</td>
+                <td>04:00 p. m.</td>
+                <td>Hecho a Tu Medida</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario de inscripción -->
+    <section id="inscripcion" class="section section-alt">
+      <div class="container form-container">
+        <div class="section-header">
+          <span class="eyebrow">Ingreso gratuito</span>
+          <h2>Inscríbete a una actividad</h2>
+          <p>Completa tus datos para reservar tu cupo.</p>
+        </div>
+
+        <form id="inscripcionForm" class="form">
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Torres" required>
+          </div>
+
+          <div class="form-group">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="ana@correo.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="actividad">Actividad</label>
+            <select id="actividad" name="actividad" required>
+              <option value="">Seleccione una actividad</option>
+              <option value="Taller de cerámica en frío">Taller de cerámica en frío</option>
+              <option value="Ilustración en vivo">Ilustración en vivo</option>
+              <option value="Estampado y personalización de tote bags">Estampado y personalización de tote bags</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-full">Inscribirme</button>
+        </form>
+
+        <!-- Mensaje de confirmación -->
+        <div id="mensajeExito" class="success-message" hidden>
+          <i class="fa-solid fa-circle-check success-icon"></i>
+          <h3>¡Estás inscrito, bienvenido a CREA FEST!</h3>
+          <p>Hemos registrado tu inscripción correctamente. Te esperamos el sábado 16 de enero de 2027 en el Parque de la Exposición.</p>
+          <a href="index.html" class="btn">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2027 Crea Fest — Parque de la Exposición, Lima.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
